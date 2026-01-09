@@ -1,0 +1,19 @@
+body{
+    margin: 50px;
+    padding: 0;
+    box-sizing: border-box;
+}
+.app{
+    width: 400px;
+    background-color: aqua;
+    margin: auto;
+    padding: 50px;
+}
+#text{
+    border: none;
+    border-radius: 20px;
+}
+#footer{
+    margin-top: 70px;
+    background-color: bisque;
+}
